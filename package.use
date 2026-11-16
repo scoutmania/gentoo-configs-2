@@ -1,0 +1,2 @@
+kde-plasma/plasma-meta -systemd sddm elogind networkmanager bluetooth
+kde-plasma/powerdevil brightness-control
