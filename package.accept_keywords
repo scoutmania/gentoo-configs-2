@@ -1,1 +1,3 @@
 app-misc/ani-cli ~amd64
+media-video/obs-studio ~amd64
+media-plugins/obs-pipewire-audio-capture ~amd64
