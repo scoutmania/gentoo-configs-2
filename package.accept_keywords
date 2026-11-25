@@ -1,3 +1,4 @@
 app-misc/ani-cli ~amd64
 media-video/obs-studio ~amd64
 media-plugins/obs-pipewire-audio-capture ~amd64
+x11-themes/kvantum ~amd64
