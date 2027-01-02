@@ -5,3 +5,5 @@ x11-themes/kvantum ~amd64
 sys-libs/libstdc++-v3 ~amd64
 =dev-libs/cxx-rust-cssparser-1.1.0 ~amd64
 www-client/torbrowser-launcher ~amd64
+x11-misc/light-locker ~amd64
+x11-apps/lightdm-gtk-greeter-settings ~amd64
